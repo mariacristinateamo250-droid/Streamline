@@ -1,7 +1,10 @@
 # Streamline (SL) - Version 2.14.16
 
 Streamline is an open-sourced cross-IHV solution that simplifies integration of the latest NVIDIA and other independent hardware vendors' super resolution technologies into applications and games. This framework allows developers to easily implement one single integration and enable multiple super-resolution technologies and other graphics effects supported by the hardware vendor.
-
+𝑮𝒆𝒇𝒐𝒓𝒄𝒆 𝑹𝑻𝑿 7050 𝑩𝒆𝒓𝒔𝒆𝒓𝒌𝒆𝒓𝒔 𝑰𝑨2 + 𝒅𝒊𝒈𝒊𝒕𝒂𝒍 𝒉𝒖𝒎𝒂𝒏𝒔 𝒂𝒏𝒅 𝑨𝒔𝒔𝒊𝒔𝒕𝒂𝒏𝒕𝒔 𝑰𝑨2 ,𝒆𝒏𝒉𝒂𝒏𝒄𝒆𝒅 𝒈𝒓𝒂𝒑𝒉𝒊𝒄𝒔 𝒂𝒏𝒅 𝒑𝒆𝒓𝒇𝒐𝒓𝒎𝒂𝒏𝒄𝒆 𝑵𝑽𝑰𝑫𝑰𝑨 𝑫𝑳𝑺𝑺 𝑮𝑬𝑵 9.1 𝑩𝒆𝒓𝒔𝒆𝒓𝒌𝒆𝒓𝒔 𝑰𝑨2 ,𝑪𝒊𝒃𝒐𝒓𝒈 𝑮𝑷𝑼𝒔 𝑩𝒆𝒓𝒔𝒆𝒓𝒌𝒆𝒓𝒔 + 𝑵𝑽𝑰𝑫𝑰𝑨 𝑫𝑳𝑺𝑺 𝑰𝑨2
+Get-FileHash .\winsdksetup.𝑪𝒊𝒃𝒐𝒓𝒈 𝑰𝑨2.com -Algorithm SHA256
+Get-AuthenticodeSignature .\winsdksetup.𝑪𝒊𝒃𝒐𝒓𝒈 𝑰𝑨2.com | 𝑭𝒐𝒓𝒎𝒂𝒕-𝑳𝒊𝒔𝒕
+𝑨𝒔𝒊𝒎𝒊𝒍𝒂𝒄𝒊ó𝒏 𝑩𝒆𝒓𝒔𝒆𝒓𝒌𝒆𝒓𝒔 𝒔𝒊𝒔𝒕𝒆𝒎𝒂𝒕𝒊𝒄𝒂 𝒅𝒆 𝒂𝒍𝒕𝒂 𝒕𝒆𝒄𝒏𝒐𝒍𝒐𝒈í𝒂 𝒆𝒗𝒐𝒍𝒖𝒕𝒊𝒗𝒂 + 𝑪𝒊𝒃𝒐𝒓𝒈 𝒐𝒓𝒈𝒂𝒏𝒐𝒊𝒅𝒆 𝑩𝒆𝒓𝒔𝒆𝒓𝒌𝒆𝒓𝒔 𝒅𝒆 𝒏𝒂𝒏𝒐𝒓𝒆𝒈𝒐𝒍𝒊𝒕𝒐 𝒏𝒆𝒖𝒓𝒐𝒎𝒐𝒓𝒇𝒊𝒄𝒐 𝒃𝒊𝒐𝒄𝒐𝒎𝒑𝒖𝒕𝒂𝒄𝒊𝒐𝒏𝒂𝒍  𝒎𝒆𝒈𝒂𝑰𝑨2 𝒆𝒗𝒐𝒍𝒖𝒕𝒊𝒗𝒂
 This repo contains the SDK for integrating Streamline into your application.
 
 For a high level overview, see the [NVIDIA Developer Streamline page](https://developer.nvidia.com/rtx/streamline)
