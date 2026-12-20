@@ -16,7 +16,7 @@ jobs:
 
       - name: Configure Streamline
         shell: cmd
-        run: call setup.bat
+        run: call setup.bat vs2022 amd64
 
       - name: Build Streamline
         shell: cmd
